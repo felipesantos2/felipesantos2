@@ -1,51 +1,24 @@
 
 # Hi, I'm Felipe 👋
 
-**Back-end Developer** | Novo Cruzeiro, MG 🌎
+**Back-end Developer** | PHP e LARAVEL 
 
+<small> Novo Cruzeiro, MG, Brasil 🌎 <small>
 
-Minha Stack de trabalho inclui o Laravel, Livewire, Tailwind, FilamentPHP, MySQL e Docker, mas ando experimentando o Python pra automatizar uns processos chatos, e cutucando Node.js e Linux (bash) para entender esses comandos que usamos no automatico no dia a dia.
+Desenvolvedor com experiência no ecossistema PHP, principalmente Laravel, trabalhando no desenvolvimento e manutenção de aplicações web, sistemas administrativos e soluções para gestão de dados.
 
-<!-- <table>
-<tr>
-    <td>Stack:</td>
-    <td></td>
-</tr>
-  <tr>
-    <td>
-      <ul>
-        <li>PHP</li>
-        <li>MySQL</li>
-        <li>LIVEWIRE</li>
-        <li>WordPress</li>
-        <li>TailwindCSS</li>
-        <li>Docker</li>
-      </ul>
-    </td>
-    <td>
-      <img src="https://gitglance-eight.vercel.app/api/combined?username=felipesantos2&style=terminal&theme=terminal&title=Stats" />
-    </td>
-  </tr>
-</table> -->
+Minha Stack de trabalho inclui o Laravel, Livewire, Tailwind, FilamentPHP, MySQL e Docker, mas ando experimentando o Python pra automatizar uns processos chatos, e Linux (bash) para entender esses comandos que usamos no automatico no dia a dia.
 
-<!-- 
+---
+    
+[![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
+[![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](#)
+[![Filament](https://img.shields.io/badge/Filament-FDAE4B?logo=filament&logoColor=fff)](#)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](#)
 
-<img src="https://gitglance-eight.vercel.app/api/combined?username=felipesantos2&style=terminal&theme=terminal&title=Stats" />
-
-### Stack:
-
-- PHP, Laravel, MySQL, Livewire, WordPress, TailwindCSS, Docker
-
-
-`Stack Principal:`
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) -->
-
+---
 
 ### Foco Atual:
 - Docker, Infra e Servidores Web
@@ -56,12 +29,5 @@ Minha Stack de trabalho inclui o Laravel, Livewire, Tailwind, FilamentPHP, MySQL
 - Autenticação e Autorização
 
 
-Tools:
 
-[![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)](#)
-[![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?logo=laravel&logoColor=white)](#)
-[![Filament](https://img.shields.io/badge/Filament-FDAE4B?logo=filament&logoColor=fff)](#)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](#)
 
