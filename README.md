@@ -25,9 +25,8 @@ Tech Stack:
 
 ### Foco Atual:
 - Docker, Infra e Servidores Web
-- Arquitetura e Design Patterns
+- Arquitetura, Design Patterns e REST API design
 - Filas e Integrações com Redis e RabbitMQ
-- REST API design
 - Testes automatizados com Pytest, PHPUnit e o Pest
 
 </samp>
