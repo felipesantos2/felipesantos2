@@ -32,5 +32,6 @@ Tech Stack:
 
 </samp>
 
-
+[Linkedin](https://www.linkedin.com/in/felipepinheiro2/)
+[Codeberg](https://codeberg.org/felipesantos2)
 
