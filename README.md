@@ -1,9 +1,10 @@
+<samp>
 
-# Hi, I'm Felipe 👋
+Hi, I'm Felipe 👋
 
-**Back-end Developer** | PHP e LARAVEL 
+Back-end Developer | PHP e LARAVEL 
 
-<small> Novo Cruzeiro, MG, Brasil 🌎 <small>
+Novo Cruzeiro, MG, Brasil 🌎 
 
 Desenvolvedor com experiência no ecossistema PHP, principalmente Laravel, trabalhando no desenvolvimento e manutenção de aplicações web, sistemas administrativos e soluções para gestão de dados.
 
@@ -38,6 +39,8 @@ AI tools:
 - Testes automatizados com Pytest
 - Autenticação e Autorização
 
+
+</samp>
 
 
 
