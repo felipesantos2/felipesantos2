@@ -27,7 +27,7 @@ Tech Stack:
 - Docker, Infra e Servidores Web
 - Arquitetura, Design Patterns e REST API design
 - Filas e Integrações com Redis e RabbitMQ
-- Testes automatizados com Pytest, PHPUnit e o Pest
+- Testes automatizados com Pytest, PHPUnit e Pest
 
 </samp>
 
