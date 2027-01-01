@@ -33,5 +33,5 @@ Tech Stack:
 
 [Linkedin](https://www.linkedin.com/in/felipepinheiro2/)
 [Codeberg](https://codeberg.org/felipesantos2)
-[dev.to](https://dev.to/felipesantos2)
+[Dev.to](https://dev.to/felipesantos2)
 
